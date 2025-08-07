@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36127.28 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SourceGeneratorTemplate.SourceGenerator", "SourceGeneratorTemplate.SourceGenerator\SourceGeneratorTemplate.SourceGenerator.csproj", "{94C0A900-C29A-4AC4-8465-EF6E862854E0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SourceGeneratorTemplate.Target", "SourceGeneratorTemplate.Target\SourceGeneratorTemplate.Target.csproj", "{E261013C-3B27-4169-A837-3090B9A79C7D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{94C0A900-C29A-4AC4-8465-EF6E862854E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94C0A900-C29A-4AC4-8465-EF6E862854E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94C0A900-C29A-4AC4-8465-EF6E862854E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94C0A900-C29A-4AC4-8465-EF6E862854E0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E261013C-3B27-4169-A837-3090B9A79C7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E261013C-3B27-4169-A837-3090B9A79C7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E261013C-3B27-4169-A837-3090B9A79C7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E261013C-3B27-4169-A837-3090B9A79C7D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1526DCB5-2F3A-4DCC-BC90-808F543D3FB4}
+	EndGlobalSection
+EndGlobal

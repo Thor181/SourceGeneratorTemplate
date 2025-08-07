@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net9.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+
+	<!--
+	Подключить сборку как анализатор кода
+	
+	OutputItemType="Analyzer" - Сообщает MSBuild, что выходные данные этого проекта (DLL с генератором кода) должны быть обработаны как анализатор Roslyn, а не как обычная сборка.
+	
+	ReferenceOutputAssembly="false" - Указывает, что основная сборка (SourceGeneratorTemplate.SourceGenerator.dll) не должна добавляться как ссылка в текущий проект. 
+	То есть генератор работает во время компиляции, но его типы не будут доступны в runtime.
+	-->
+	<ItemGroup>
+		<ProjectReference Include="..\SourceGeneratorTemplate.SourceGenerator\SourceGeneratorTemplate.SourceGenerator.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
+	</ItemGroup>
+
+</Project>
